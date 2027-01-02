@@ -1,0 +1,1 @@
+Leia o `README.md`. Textos em português do Brasil, simples e sem travessão. Nunca inventar número, depoimento ou recurso que não existe. Conta nova entra em `lib/motor` com teste em `testes/motor.test.ts`.
